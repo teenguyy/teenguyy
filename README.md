@@ -30,4 +30,4 @@
 ## Connect With Me
 
 - LinkedIn : [linkedin.com/in/tanishk-choudhary-275720430](https://www.linkedin.com/in/tanishk-choudhary-275720430)
-- Email : choudharyshrey13@gmail.com
+- Email : choudharytanishk2008@gmail.com
